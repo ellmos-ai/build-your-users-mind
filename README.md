@@ -531,7 +531,7 @@ All 140 contract and projection tests pass (100% green) across Python 3.10, 3.11
 | Tool | Focus | Role in Ecosystem | Interface |
 |---|---|---|---|
 | [coma](https://github.com/ellmos-ai/coma) | Context Management | Local-first memory backbone & conversation state manager | Python CLI |
-| [swarm-ai](https://github.com/ellmos-ai/swarm-ai) | Multi-Agent Swarms | Hierarchical worker dispatch & consensus classification | Python Core |
+| [swarm-ai](https://github.com/ellmos-ai/swarm_ai) | Multi-Agent Swarms | Hierarchical worker dispatch & consensus classification | Python Core |
 | [memoryhooker](https://github.com/ellmos-ai/memoryhooker) | Memory Triggers | Hook-based persistence & reactive context recall | Python Core |
 | [workflowhooker](https://github.com/ellmos-ai/workflowhooker) | Workflow Hooks | Pre/post-execution hooks for autonomous agent pipelines | Python Core |
 | [system-explorer](https://github.com/ellmos-ai/system-explorer) | Discovery Engine | Fleet introspection & stack composition tools | Python CLI |
