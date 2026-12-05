@@ -509,7 +509,7 @@ Alle 140 Vertragstests bestehen (100% grün) unter Python 3.10 bis 3.13 auf Wind
 | Tool | Fokus | Rolle im Ökosystem | Schnittstelle |
 |---|---|---|---|
 | [coma](https://github.com/ellmos-ai/coma) | Kontext-Management | Local-first Gedächtnis-Backbone & State-Manager | Python CLI |
-| [swarm-ai](https://github.com/ellmos-ai/swarm-ai) | Multi-Agenten Schwärme | Hierarchischer Worker-Dispatch & Konsensus | Python Core |
+| [swarm-ai](https://github.com/ellmos-ai/swarm_ai) | Multi-Agenten Schwärme | Hierarchischer Worker-Dispatch & Konsensus | Python Core |
 | [memoryhooker](https://github.com/ellmos-ai/memoryhooker) | Gedächtnis-Trigger | Reaktiver Kontext-Abruf über Hooks | Python Core |
 | [workflowhooker](https://github.com/ellmos-ai/workflowhooker) | Workflow-Hooks | Lifecycle-Hooks für Agentenpipelines | Python Core |
 | [system-explorer](https://github.com/ellmos-ai/system-explorer) | Discovery Engine | Flotten-Introspektion & Stack-Komposition | Python CLI |
