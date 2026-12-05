@@ -537,7 +537,6 @@ All 140 contract and projection tests pass (100% green) across Python 3.10, 3.11
 | [system-explorer](https://github.com/ellmos-ai/system-explorer) | Discovery Engine | Fleet introspection & stack composition tools | Python CLI |
 | [policy-registry](https://github.com/ellmos-ai/policy-registry) | Policy Contracts | Declarative security policies & validation rules | Python CLI |
 | [sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync) | SQLite Transit | Encrypted SQLite replication & snapshot sync | Python CLI |
-| [ellmos-delegation-authority](https://github.com/ellmos-ai/ellmos-delegation-authority) | Delegation | Dynamic role routing & task assignment | Python Core |
 | [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | MCP Control | Central capability routing & MCP profile lifecycle | MCP Server |
 | [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | File Operations | Local-first atomic file management MCP server | MCP Server |
 | [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | Code Intelligence | AST parsing, diagnostics & preview-safe refactoring | MCP Server |

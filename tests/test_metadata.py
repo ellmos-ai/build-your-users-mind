@@ -195,8 +195,18 @@ class TestMetadataParity(unittest.TestCase):
         self.assertIn("system-explorer", readme_en_text)
         self.assertIn("policy-registry", readme_en_text)
         self.assertIn("sqlite-transit-sync", readme_en_text)
-        self.assertIn("ellmos-delegation-authority", readme_en_text)
         self.assertIn("open-bricks", readme_en_text)
+
+    def test_no_links_to_private_sibling_repositories(self):
+        """Private repositories are a 404 for every reader of the public documents."""
+        private_repos = (
+            "ellmos-ai/ellmos-delegation-authority",
+            "research-line/prompt-archaeology-casestudy2",
+        )
+        for path in (self.readme_en, self.readme_de, self.llms_txt):
+            text = path.read_text(encoding="utf-8")
+            for repo in private_repos:
+                self.assertNotIn(f"github.com/{repo}", text, f"{path.name} links private repository {repo}")
 
     def test_third_party_licenses_inventory_and_zero_dependencies(self):
         """THIRD_PARTY_LICENSES.md must exist and certify zero runtime dependencies."""
