@@ -515,7 +515,6 @@ Alle 140 Vertragstests bestehen (100% grün) unter Python 3.10 bis 3.13 auf Wind
 | [system-explorer](https://github.com/ellmos-ai/system-explorer) | Discovery Engine | Flotten-Introspektion & Stack-Komposition | Python CLI |
 | [policy-registry](https://github.com/ellmos-ai/policy-registry) | Richtlinien-Verträge | Deklarative Sicherheitsregeln & Validierung | Python CLI |
 | [sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync) | SQLite Transit | Verschlüsselte SQLite-Replikation & Snapshots | Python CLI |
-| [ellmos-delegation-authority](https://github.com/ellmos-ai/ellmos-delegation-authority) | Delegation | Dynamisches Rollen-Routing & Aufgabenzuweisung | Python Core |
 | [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | MCP Control | Zentrale Fähigkeitsverwaltung & Profil-Lifecycle | MCP Server |
 | [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | Dateioperationen | Lokaler atomarer Dateimanagement MCP-Server | MCP Server |
 | [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | Code-Intelligenz | AST-Parsing, Diagnostik & Refactoring | MCP Server |
