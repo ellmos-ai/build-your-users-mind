@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/ellmos-ai/build-your-users-mind/schemas/decision-prediction-event.schema.json",
+  "$id": "https://github.com/open201miles/build-your-users-mind/schemas/decision-prediction-event.schema.json",
   "title": "BYUM append-only decision prediction event",
   "type": "object",
   "required": ["schema", "event_id", "prediction_id", "event_type", "occurred_at"],

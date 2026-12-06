@@ -3,9 +3,9 @@
 # build-your-users-mind
 
 <p align="center">
-  <a href="https://github.com/ellmos-ai/build-your-users-mind/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ellmos-ai/build-your-users-mind/ci.yml?branch=master&label=CI&logo=github" alt="CI"></a>
-  <a href="https://github.com/ellmos-ai/build-your-users-mind/actions"><img src="https://img.shields.io/badge/tests-140%20passed%20%7C%20100%25%20green-brightgreen" alt="Tests"></a>
-  <a href="https://github.com/ellmos-ai/build-your-users-mind/releases"><img src="https://img.shields.io/badge/version-1.1.0--dev-blue" alt="Version"></a>
+  <a href="https://github.com/open201miles/build-your-users-mind/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/open201miles/build-your-users-mind/ci.yml?branch=master&label=CI&logo=github" alt="CI"></a>
+  <a href="https://github.com/open201miles/build-your-users-mind/actions"><img src="https://img.shields.io/badge/tests-140%20passed%20%7C%20100%25%20green-brightgreen" alt="Tests"></a>
+  <a href="https://github.com/open201miles/build-your-users-mind/releases"><img src="https://img.shields.io/badge/version-1.1.0--dev-blue" alt="Version"></a>
   <a href="https://www.python.org"><img src="https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue" alt="Python"></a>
   <a href="#"><img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey" alt="Platform"></a>
   <a href="NOTICE"><img src="https://img.shields.io/badge/Attribution-NOTICE-blue.svg" alt="Attribution"></a>
@@ -68,7 +68,7 @@ It works by **feedforward**: the agent makes an explicitly uncertain feedback pr
 
 | Property | Value |
 |---|---|
-| **Canonical Repository** | `ellmos-ai/build-your-users-mind` |
+| **Canonical Repository** | `open201miles/build-your-users-mind` |
 | **Umbrella Ecosystem** | `open-bricks` (ellmos-ai organization) |
 | **Language & Toolchain** | Python >=3.10 (Standard Library, 0 runtime dependencies) |
 | **Target Runtime** | Desktop Native: Windows 10/11, POSIX Linux, macOS |
@@ -361,7 +361,7 @@ For batch evaluation of avatar decisions (step 4), [`templates/AVATAR-RATING.tem
 - **Input schema**: [`schemas/avatar-rating-input.schema.json`](schemas/avatar-rating-input.schema.json) (`entries` with `id`, `kontext`, `entscheidung`, `konfidenz`, `ziel`).
 - **Response schema**: [`schemas/avatar-rating-response.schema.json`](schemas/avatar-rating-response.schema.json) (`ratings` with `score` 0–10 or `null`, editable `note`, and optional continuous `dictation`).
 - **Feedback import**: `python scripts/rating_form.py import-feedback --response <file.json> --out WHAT-USER-SAID-ABOUT.md` converts rated entries directly into the format parsed by [`scripts/score_predictions.py`](scripts/score_predictions.py).
-- **Optional local voice notes (disabled by default)**: Configure `voice` in `config.local.json` (gitignored, see [`templates/avatar-rating.config.example.json`](templates/avatar-rating.config.example.json)). Only when `voice.enabled` is `true` **and** [`ellmos-voice-io`](https://github.com/ellmos-ai/ellmos-voice-io) is installed locally with STT available does each note render a microphone button targeting the loopback-only bridge (`python scripts/rating_form.py serve`); audio never leaves the local machine. If enabled while the module is absent, a visible notice is shown and the rating form keeps working unchanged.
+- **Optional local voice notes (disabled by default)**: Configure `voice` in `config.local.json` (gitignored, see [`templates/avatar-rating.config.example.json`](templates/avatar-rating.config.example.json)). Only when `voice.enabled` is `true` **and** [`ellmos-voice-io`](https://github.com/open201miles/201miles-voice-io) is installed locally with STT available does each note render a microphone button targeting the loopback-only bridge (`python scripts/rating_form.py serve`); audio never leaves the local machine. If enabled while the module is absent, a visible notice is shown and the rating form keeps working unchanged.
 - **Autosave**: While `serve` runs, every change is also written to `~/.byum/ratings/<run_id>.json` (atomic, last 20 versions) when the page is opened from `http://127.0.0.1:8765/`; the store serves only that origin, so `file://` pages keep localStorage. "Antworten laden" re-imports a downloaded response file.
 - **Microphone grant and bigger models**: Serve the page from the bridge (`serve --html <page>`, then open `http://127.0.0.1:8765/`) so the browser remembers the microphone grant; on `file://` it asks once per page load. For better German accuracy set `voice.engine: "remote"` and `voice.remote_url: "http://127.0.0.1:8766/transcribe"`, and run `scripts/stt_server.py` (mlx-whisper, default `whisper-large-v3-turbo`). Both sides only talk loopback; if the worker runs on another machine, audio leaves this one only through a port forward you set up yourself (e.g. `ssh -N -L 127.0.0.1:8766:127.0.0.1:8766 user@host`).
 
@@ -377,7 +377,7 @@ For batch evaluation of avatar decisions (step 4), [`templates/AVATAR-RATING.tem
 Run the deterministic preparation/validation pipeline and feedback scorer **offline** on synthetic data — no LLM, no API key, no network:
 
 ```bash
-git clone https://github.com/ellmos-ai/build-your-users-mind
+git clone https://github.com/open201miles/build-your-users-mind
 cd build-your-users-mind
 python examples/synthetic-demo/run_demo.py
 ```
@@ -530,16 +530,16 @@ All 140 contract and projection tests pass (100% green) across Python 3.10, 3.11
 
 | Tool | Focus | Role in Ecosystem | Interface |
 |---|---|---|---|
-| [coma](https://github.com/ellmos-ai/coma) | Context Management | Local-first memory backbone & conversation state manager | Python CLI |
-| [swarm-ai](https://github.com/ellmos-ai/swarm_ai) | Multi-Agent Swarms | Hierarchical worker dispatch & consensus classification | Python Core |
-| [memoryhooker](https://github.com/ellmos-ai/memoryhooker) | Memory Triggers | Hook-based persistence & reactive context recall | Python Core |
-| [workflowhooker](https://github.com/ellmos-ai/workflowhooker) | Workflow Hooks | Pre/post-execution hooks for autonomous agent pipelines | Python Core |
-| [system-explorer](https://github.com/ellmos-ai/system-explorer) | Discovery Engine | Fleet introspection & stack composition tools | Python CLI |
-| [policy-registry](https://github.com/ellmos-ai/policy-registry) | Policy Contracts | Declarative security policies & validation rules | Python CLI |
-| [sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync) | SQLite Transit | Encrypted SQLite replication & snapshot sync | Python CLI |
-| [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | MCP Control | Central capability routing & MCP profile lifecycle | MCP Server |
-| [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | File Operations | Local-first atomic file management MCP server | MCP Server |
-| [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | Code Intelligence | AST parsing, diagnostics & preview-safe refactoring | MCP Server |
+| [coma](https://github.com/open201miles/coma) | Context Management | Local-first memory backbone & conversation state manager | Python CLI |
+| [swarm-ai](https://github.com/open201miles/swarm_ai) | Multi-Agent Swarms | Hierarchical worker dispatch & consensus classification | Python Core |
+| [memoryhooker](https://github.com/open201miles/memoryhooker) | Memory Triggers | Hook-based persistence & reactive context recall | Python Core |
+| [workflowhooker](https://github.com/open201miles/workflowhooker) | Workflow Hooks | Pre/post-execution hooks for autonomous agent pipelines | Python Core |
+| [system-explorer](https://github.com/open201miles/system-explorer) | Discovery Engine | Fleet introspection & stack composition tools | Python CLI |
+| [policy-registry](https://github.com/open201miles/policy-registry) | Policy Contracts | Declarative security policies & validation rules | Python CLI |
+| [sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync) | SQLite Transit | Encrypted SQLite replication & snapshot sync | Python CLI |
+| [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | MCP Control | Central capability routing & MCP profile lifecycle | MCP Server |
+| [ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | File Operations | Local-first atomic file management MCP server | MCP Server |
+| [ellmos-codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | Code Intelligence | AST parsing, diagnostics & preview-safe refactoring | MCP Server |
 | [DevCenter](https://github.com/dev-bricks/DevCenter) | Developer Hub | Central developer portal across all open-bricks products | PySide6 GUI |
 | [CodeBox](https://github.com/dev-bricks/CodeBox) | Code Utilities | Developer utilities, syntax parsers, and packaging tools | PySide6 GUI |
 | [MethodenAnalyser](https://github.com/dev-bricks/MethodenAnalyser) | Method Analysis | AST-based Python code analysis & structural inspection | Tkinter / CLI |

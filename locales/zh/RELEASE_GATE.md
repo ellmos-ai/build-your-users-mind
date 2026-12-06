@@ -4,7 +4,7 @@
 
 **日期：** 2026-06-17
 **结果：** **10 PASS / 0 FAIL / 0 WARN → 准备好进行公开分发**
-**目标仓库：** `ellmos-ai/build-your-users-mind`（首先为**私有**）
+**目标仓库：** `open201miles/build-your-users-mind`（首先为**私有**）
 **提交：** 本地初始化，尚未推送（等待明确的 Go 指令）。
 
 | # | 检查项 | 结果 |
@@ -26,7 +26,7 @@
 - 仓库中无私人语料库或已填充的化身文件（通过 `.gitignore` 强制执行）。
 
 ## 实际推送前的步骤（操作人员步骤）
-1. 将 GitHub 仓库 `ellmos-ai/build-your-users-mind` 创建为**私有**。
+1. 将 GitHub 仓库 `open201miles/build-your-users-mind` 创建为**私有**。
 2. 设置远程仓库（remote）并推送。
 3. 配置主题（topics）：theory-of-mind, llm, user-modeling, personalization, ai-agents, prompt-analysis。
 4. 仅在明确授权释放后才设为公开（准出绿灯，从内容角度看 Claude 路径已足够）。

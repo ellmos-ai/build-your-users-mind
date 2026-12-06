@@ -3,7 +3,7 @@
 Last-checked: 2026-10-29
 Version: 1.1.0-dev (development, not stable)
 Tests: 140 passed
-Canonical repository: https://github.com/ellmos-ai/build-your-users-mind
+Canonical repository: https://github.com/open201miles/build-your-users-mind
 Primary language: English
 Translations: README_de.md, locales/de, locales/es, locales/ja, locales/ru, locales/zh
 License: MIT
@@ -45,16 +45,16 @@ Umbrella: open-bricks
 
 ## Sibling Tools & Ecosystem
 
-- [ellmos-ai/coma](https://github.com/ellmos-ai/coma) — Context manager and local-first memory backbone
-- [ellmos-ai/swarm-ai](https://github.com/ellmos-ai/swarm_ai) — Multi-agent swarm orchestration and consensus
-- [ellmos-ai/memoryhooker](https://github.com/ellmos-ai/memoryhooker) — Reactive hook triggers for local agent memory
-- [ellmos-ai/workflowhooker](https://github.com/ellmos-ai/workflowhooker) — Workflow automation and lifecycle events
-- [ellmos-ai/system-explorer](https://github.com/ellmos-ai/system-explorer) — Fleet discovery and inspection infrastructure
-- [ellmos-ai/policy-registry](https://github.com/ellmos-ai/policy-registry) — Canonical policy distribution and contract verification
-- [ellmos-ai/sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync) — Transactional SQLite replication and backup
-- [ellmos-ai/ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) — Central capability routing and MCP profile lifecycle
-- [ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) — Local-first atomic file management MCP server
-- [ellmos-ai/ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) — AST parsing, diagnostics & preview-safe refactoring
+- [open201miles/coma](https://github.com/open201miles/coma) — Context manager and local-first memory backbone
+- [ellmos-ai/swarm-ai](https://github.com/open201miles/swarm_ai) — Multi-agent swarm orchestration and consensus
+- [open201miles/memoryhooker](https://github.com/open201miles/memoryhooker) — Reactive hook triggers for local agent memory
+- [open201miles/workflowhooker](https://github.com/open201miles/workflowhooker) — Workflow automation and lifecycle events
+- [open201miles/system-explorer](https://github.com/open201miles/system-explorer) — Fleet discovery and inspection infrastructure
+- [open201miles/policy-registry](https://github.com/open201miles/policy-registry) — Canonical policy distribution and contract verification
+- [open201miles/sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync) — Transactional SQLite replication and backup
+- [open201miles/controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) — Central capability routing and MCP profile lifecycle
+- [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) — Local-first atomic file management MCP server
+- [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) — AST parsing, diagnostics & preview-safe refactoring
 - [dev-bricks/DevCenter](https://github.com/dev-bricks/DevCenter) — Central developer portal across all open-bricks products
 - [dev-bricks/CodeBox](https://github.com/dev-bricks/CodeBox) — Developer utilities, syntax parsers, and packaging tools
 - [dev-bricks/MethodenAnalyser](https://github.com/dev-bricks/MethodenAnalyser) — AST-based Python code analysis and structural inspection
@@ -95,7 +95,7 @@ Umbrella: open-bricks
 
 ## Search phrases
 
-- `ellmos-ai/build-your-users-mind`
+- `open201miles/build-your-users-mind`
 - `build-your-users-mind theory of mind user model`
 - `AI agent theory of mind user model`
 - `LLM user modeling from interaction logs`

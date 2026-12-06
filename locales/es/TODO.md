@@ -4,7 +4,7 @@
 
 **Fecha de auditoría:** 2026-06-17
 **Auditor:** Claude (para Lukas Geiger)
-**Repositorio destino:** `ellmos-ai/build-your-users-mind` (inicialmente privado)
+**Repositorio destino:** `open201miles/build-your-users-mind` (inicialmente privado)
 **Estado:** `development` — el camino de Claude está completo; la implementación de referencia privada existe.
 
 ---

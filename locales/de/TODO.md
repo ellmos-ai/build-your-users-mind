@@ -4,7 +4,7 @@
 
 **Audit Date:** 2026-06-17
 **Auditor:** Claude (für Lukas Geiger)
-**Target Repo:** `ellmos-ai/build-your-users-mind` (zuerst privat)
+**Target Repo:** `open201miles/build-your-users-mind` (zuerst privat)
 **Status:** `development` — Claude-Pfad vollständig; Referenz-Implementierung privat vorhanden.
 
 ---

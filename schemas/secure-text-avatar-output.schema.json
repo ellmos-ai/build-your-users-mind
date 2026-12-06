@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/ellmos-ai/build-your-users-mind/schemas/secure-text-avatar-output.schema.json",
+  "$id": "https://github.com/open201miles/build-your-users-mind/schemas/secure-text-avatar-output.schema.json",
   "title": "BYUM Secure-Mode text-avatar result",
   "type": "object",
   "required": [

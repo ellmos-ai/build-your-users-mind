@@ -4,7 +4,7 @@
 
 **日付:** 2026-06-17
 **結果:** **10 PASS / 0 FAIL / 0 WARN → 一般公開の準備完了**
-**対象リポジトリ:** `ellmos-ai/build-your-users-mind` (最初は **プライベート**)
+**対象リポジトリ:** `open201miles/build-your-users-mind` (最初は **プライベート**)
 **コミット:** ローカルで初期化済み、プッシュ未実行 (明示的な指示待ち)。
 
 | # | チェック項目 | 結果 |
@@ -26,7 +26,7 @@
 - リポジトリ内にプライベートコーパスや生成されたアバターファイルはありません (`.gitignore` で強制)。
 
 ## 実際のプッシュ前（オペレーターの手順）
-1. GitHub リポジトリ `ellmos-ai/build-your-users-mind` を **プライベート** として作成します。
+1. GitHub リポジトリ `open201miles/build-your-users-mind` を **プライベート** として作成します。
 2. リモートを設定し、プッシュします。
 3. トピックを設定します: theory-of-mind, llm, user-modeling, personalization, ai-agents, prompt-analysis.
 4. 明示的な公開の承認後にのみパブリック（公開）に切り替えます（ゲートは緑色で、内容的には Claude パスで十分です）。

@@ -371,7 +371,7 @@ class TestMetadataParity(unittest.TestCase):
     def test_pep639_license_files_and_notice_url(self):
         """pyproject.toml must declare Notice URL and all license files."""
         pyproj = self.pyproject.read_text(encoding="utf-8")
-        self.assertIn('Notice = "https://raw.githubusercontent.com/ellmos-ai/build-your-users-mind/master/NOTICE"', pyproj)
+        self.assertIn('Notice = "https://raw.githubusercontent.com/open201miles/build-your-users-mind/master/NOTICE"', pyproj)
         self.assertIn('"NOTICE"', pyproj)
         self.assertIn('"THIRD_PARTY_LICENSES.txt"', pyproj)
 

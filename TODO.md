@@ -1,7 +1,7 @@
 # Development status: build-your-users-mind
 
 **Audit date:** 2026-08-26<br>
-**Target:** `ellmos-ai/build-your-users-mind` (public)<br>
+**Target:** `open201miles/build-your-users-mind` (public)<br>
 **Version:** `1.1.0-dev`<br>
 **Status:** development — deterministic pipeline hardened; semantic quality remains human-gated.
 

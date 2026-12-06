@@ -4,7 +4,7 @@
 
 **审计日期：** 2026-06-17
 **审计员：** Claude（代表 Lukas Geiger）
-**目标仓库：** `ellmos-ai/build-your-users-mind`（首先为私有）
+**目标仓库：** `open201miles/build-your-users-mind`（首先为私有）
 **状态：** `development` —— Claude 路径已完成；存在私有参考实现。
 
 ---
