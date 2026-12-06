@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/ellmos-ai/build-your-users-mind/schemas/avatar-rating-response.schema.json",
+  "$id": "https://github.com/open201miles/build-your-users-mind/schemas/avatar-rating-response.schema.json",
   "title": "BYUM avatar decision rating response",
   "type": "object",
   "required": ["schema", "run_id", "saved_at", "ratings"],

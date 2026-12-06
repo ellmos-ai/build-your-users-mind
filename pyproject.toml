@@ -62,16 +62,16 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/ellmos-ai/build-your-users-mind"
-Documentation = "https://github.com/ellmos-ai/build-your-users-mind#readme"
-Repository = "https://github.com/ellmos-ai/build-your-users-mind.git"
-"Bug Tracker" = "https://github.com/ellmos-ai/build-your-users-mind/issues"
-Changelog = "https://github.com/ellmos-ai/build-your-users-mind/blob/master/CHANGELOG.md"
-Contributing = "https://github.com/ellmos-ai/build-your-users-mind/blob/master/CONTRIBUTING.md"
-Security = "https://github.com/ellmos-ai/build-your-users-mind/blob/master/SECURITY.md"
-"Plain-Text License" = "https://raw.githubusercontent.com/ellmos-ai/build-your-users-mind/master/LICENSE"
-Notice = "https://raw.githubusercontent.com/ellmos-ai/build-your-users-mind/master/NOTICE"
-"Third-Party Licenses Text" = "https://raw.githubusercontent.com/ellmos-ai/build-your-users-mind/master/THIRD_PARTY_LICENSES.txt"
+Homepage = "https://github.com/open201miles/build-your-users-mind"
+Documentation = "https://github.com/open201miles/build-your-users-mind#readme"
+Repository = "https://github.com/open201miles/build-your-users-mind.git"
+"Bug Tracker" = "https://github.com/open201miles/build-your-users-mind/issues"
+Changelog = "https://github.com/open201miles/build-your-users-mind/blob/master/CHANGELOG.md"
+Contributing = "https://github.com/open201miles/build-your-users-mind/blob/master/CONTRIBUTING.md"
+Security = "https://github.com/open201miles/build-your-users-mind/blob/master/SECURITY.md"
+"Plain-Text License" = "https://raw.githubusercontent.com/open201miles/build-your-users-mind/master/LICENSE"
+Notice = "https://raw.githubusercontent.com/open201miles/build-your-users-mind/master/NOTICE"
+"Third-Party Licenses Text" = "https://raw.githubusercontent.com/open201miles/build-your-users-mind/master/THIRD_PARTY_LICENSES.txt"
 "Parent Organization" = "https://github.com/ellmos-ai"
 "Umbrella Ecosystem" = "https://github.com/open-bricks"
 

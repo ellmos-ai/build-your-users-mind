@@ -33,7 +33,7 @@ If you discover a security vulnerability, data leak risk, or redaction bypass, p
 - **Ecosystem Security**: [security@open-bricks.org](mailto:security@open-bricks.org)
 - **Primary Maintainer**: [support@lukasgeiger.com](mailto:support@lukasgeiger.com)
 - **Ecosystem Lead**: [lukas@open-bricks.org](mailto:lukas@open-bricks.org)
-- **GitHub Security Advisories**: [Open a Private Advisory](https://github.com/ellmos-ai/build-your-users-mind/security/advisories)
+- **GitHub Security Advisories**: [Open a Private Advisory](https://github.com/open201miles/build-your-users-mind/security/advisories)
 - **Response SLA**: Initial triage and acknowledgment within 48 hours.
 
 ---
@@ -71,5 +71,5 @@ Wenn Sie eine Sicherheitslücke, Schwärzungsumgehung oder unzureichende Isolati
 - **Ökosystem-Sicherheit**: [security@open-bricks.org](mailto:security@open-bricks.org)
 - **Maintainer**: [support@lukasgeiger.com](mailto:support@lukasgeiger.com)
 - **Ökosystem-Leitung**: [lukas@open-bricks.org](mailto:lukas@open-bricks.org)
-- **GitHub Security Advisories**: [Privaten Sicherheitsbericht öffnen](https://github.com/ellmos-ai/build-your-users-mind/security/advisories)
+- **GitHub Security Advisories**: [Privaten Sicherheitsbericht öffnen](https://github.com/open201miles/build-your-users-mind/security/advisories)
 - **Reaktionszeit (SLA)**: Erste Rückmeldung innerhalb von maximal 48 Stunden.

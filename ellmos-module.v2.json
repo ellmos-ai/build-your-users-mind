@@ -51,7 +51,7 @@
   "source_of_truth": {
     "type": "git-repository",
     "path": ".",
-    "repository": "https://github.com/ellmos-ai/build-your-users-mind"
+    "repository": "https://github.com/open201miles/build-your-users-mind"
   },
   "adapters": [
     {"type": "cli-wrapper", "id": "scripts/corpus_extract.py"},

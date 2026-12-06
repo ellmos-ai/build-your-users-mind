@@ -3,9 +3,9 @@
 # build-your-users-mind
 
 <p align="center">
-  <a href="https://github.com/ellmos-ai/build-your-users-mind/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ellmos-ai/build-your-users-mind/ci.yml?branch=master&label=CI&logo=github" alt="CI"></a>
-  <a href="https://github.com/ellmos-ai/build-your-users-mind/actions"><img src="https://img.shields.io/badge/tests-140%20passed%20%7C%20100%25%20gr%C3%BCn-brightgreen" alt="Tests"></a>
-  <a href="https://github.com/ellmos-ai/build-your-users-mind/releases"><img src="https://img.shields.io/badge/version-1.1.0--dev-blue" alt="Version"></a>
+  <a href="https://github.com/open201miles/build-your-users-mind/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/open201miles/build-your-users-mind/ci.yml?branch=master&label=CI&logo=github" alt="CI"></a>
+  <a href="https://github.com/open201miles/build-your-users-mind/actions"><img src="https://img.shields.io/badge/tests-140%20passed%20%7C%20100%25%20gr%C3%BCn-brightgreen" alt="Tests"></a>
+  <a href="https://github.com/open201miles/build-your-users-mind/releases"><img src="https://img.shields.io/badge/version-1.1.0--dev-blue" alt="Version"></a>
   <a href="https://www.python.org"><img src="https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue" alt="Python"></a>
   <a href="#"><img src="https://img.shields.io/badge/plattform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey" alt="Plattform"></a>
   <a href="NOTICE"><img src="https://img.shields.io/badge/Attribution-NOTICE-blue.svg" alt="Attribution"></a>
@@ -68,7 +68,7 @@ Es funktioniert per **Feedforward**: Der Agent trifft eine explizit mit Unsicher
 
 | Eigenschaft | Wert |
 |---|---|
-| **Kanonisches Repository** | `ellmos-ai/build-your-users-mind` |
+| **Kanonisches Repository** | `open201miles/build-your-users-mind` |
 | **Dachorganisation** | `open-bricks` (ellmos-ai Organisation) |
 | **Sprache & Toolchain** | Python >=3.10 (Standardbibliothek, 0 Laufzeit-Abhängigkeiten) |
 | **Ziel-Laufzeitumgebung** | Desktop Nativ: Windows 10/11, POSIX Linux, macOS |
@@ -368,7 +368,7 @@ Für die gebündelte Rückbewertung von Avatar-Entscheidungen (Stufe 4) erzeugen
 Führe die deterministische Validierungspipeline und den Feedback-Scorer **offline** auf synthetischen Daten aus:
 
 ```bash
-git clone https://github.com/ellmos-ai/build-your-users-mind
+git clone https://github.com/open201miles/build-your-users-mind
 cd build-your-users-mind
 python examples/synthetic-demo/run_demo.py
 ```
@@ -508,16 +508,16 @@ Alle 140 Vertragstests bestehen (100% grün) unter Python 3.10 bis 3.13 auf Wind
 
 | Tool | Fokus | Rolle im Ökosystem | Schnittstelle |
 |---|---|---|---|
-| [coma](https://github.com/ellmos-ai/coma) | Kontext-Management | Local-first Gedächtnis-Backbone & State-Manager | Python CLI |
-| [swarm-ai](https://github.com/ellmos-ai/swarm_ai) | Multi-Agenten Schwärme | Hierarchischer Worker-Dispatch & Konsensus | Python Core |
-| [memoryhooker](https://github.com/ellmos-ai/memoryhooker) | Gedächtnis-Trigger | Reaktiver Kontext-Abruf über Hooks | Python Core |
-| [workflowhooker](https://github.com/ellmos-ai/workflowhooker) | Workflow-Hooks | Lifecycle-Hooks für Agentenpipelines | Python Core |
-| [system-explorer](https://github.com/ellmos-ai/system-explorer) | Discovery Engine | Flotten-Introspektion & Stack-Komposition | Python CLI |
-| [policy-registry](https://github.com/ellmos-ai/policy-registry) | Richtlinien-Verträge | Deklarative Sicherheitsregeln & Validierung | Python CLI |
-| [sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync) | SQLite Transit | Verschlüsselte SQLite-Replikation & Snapshots | Python CLI |
-| [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | MCP Control | Zentrale Fähigkeitsverwaltung & Profil-Lifecycle | MCP Server |
-| [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | Dateioperationen | Lokaler atomarer Dateimanagement MCP-Server | MCP Server |
-| [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | Code-Intelligenz | AST-Parsing, Diagnostik & Refactoring | MCP Server |
+| [coma](https://github.com/open201miles/coma) | Kontext-Management | Local-first Gedächtnis-Backbone & State-Manager | Python CLI |
+| [swarm-ai](https://github.com/open201miles/swarm_ai) | Multi-Agenten Schwärme | Hierarchischer Worker-Dispatch & Konsensus | Python Core |
+| [memoryhooker](https://github.com/open201miles/memoryhooker) | Gedächtnis-Trigger | Reaktiver Kontext-Abruf über Hooks | Python Core |
+| [workflowhooker](https://github.com/open201miles/workflowhooker) | Workflow-Hooks | Lifecycle-Hooks für Agentenpipelines | Python Core |
+| [system-explorer](https://github.com/open201miles/system-explorer) | Discovery Engine | Flotten-Introspektion & Stack-Komposition | Python CLI |
+| [policy-registry](https://github.com/open201miles/policy-registry) | Richtlinien-Verträge | Deklarative Sicherheitsregeln & Validierung | Python CLI |
+| [sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync) | SQLite Transit | Verschlüsselte SQLite-Replikation & Snapshots | Python CLI |
+| [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | MCP Control | Zentrale Fähigkeitsverwaltung & Profil-Lifecycle | MCP Server |
+| [ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | Dateioperationen | Lokaler atomarer Dateimanagement MCP-Server | MCP Server |
+| [ellmos-codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | Code-Intelligenz | AST-Parsing, Diagnostik & Refactoring | MCP Server |
 | [DevCenter](https://github.com/dev-bricks/DevCenter) | Entwickler-Portal | Zentrales Entwickler-Hub aller open-bricks Produkte | PySide6 GUI |
 | [CodeBox](https://github.com/dev-bricks/CodeBox) | Code-Dienstprogramme | Syntax-Parser, Viewer und Packaging-Tools | PySide6 GUI |
 | [MethodenAnalyser](https://github.com/dev-bricks/MethodenAnalyser) | Methoden-Analyse | AST-basierte Python-Code-Analyse & Inspektion | Tkinter / CLI |

@@ -4,7 +4,7 @@
 
 **Datum:** 2026-06-17
 **Ergebnis:** **10 PASS / 0 FAIL / 0 WARN → READY FOR PUBLIC RELEASE**
-**Zielrepo:** `ellmos-ai/build-your-users-mind` (zuerst **privat**)
+**Zielrepo:** `open201miles/build-your-users-mind` (zuerst **privat**)
 **Commit:** lokal initialisiert, kein Push (wartet auf explizites Go).
 
 | # | Check | Ergebnis |
@@ -26,7 +26,7 @@
 - Kein privater Korpus / keine ausgefüllten Avatar-Dateien im Repo (per `.gitignore`).
 
 ## Vor dem tatsächlichen Push (Operator-Schritte)
-1. GitHub-Repo `ellmos-ai/build-your-users-mind` **privat** anlegen.
+1. GitHub-Repo `open201miles/build-your-users-mind` **privat** anlegen.
 2. Remote setzen, pushen.
 3. Topics setzen: theory-of-mind, llm, user-modeling, personalization, ai-agents, prompt-analysis.
 4. Public erst nach bewusster Freigabe (Gate ist grün, inhaltlich genügt der Claude-Pfad).

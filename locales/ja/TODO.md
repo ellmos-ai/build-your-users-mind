@@ -4,7 +4,7 @@
 
 **監査日:** 2026-06-17
 **監査担当者:** Claude (Lukas Geiger の代理)
-**対象リポジトリ:** `ellmos-ai/build-your-users-mind` (最初はプライベート)
+**対象リポジトリ:** `open201miles/build-your-users-mind` (最初はプライベート)
 **ステータス:** `development` — Claude パスは完了。プライベートな参照実装が存在。
 
 ---

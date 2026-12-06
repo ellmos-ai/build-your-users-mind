@@ -4,7 +4,7 @@
 
 **Fecha:** 2026-06-17
 **Resultado:** **10 PASS / 0 FAIL / 0 WARN → READY FOR PUBLIC RELEASE**
-**Repositorio destino:** `ellmos-ai/build-your-users-mind` (inicialmente **privado**)
+**Repositorio destino:** `open201miles/build-your-users-mind` (inicialmente **privado**)
 **Commit:** Inicializado localmente, sin push (esperando aprobación explícita).
 
 | # | Verificación | Resultado |
@@ -26,7 +26,7 @@
 - Sin corpus privado ni archivos de avatar completados en el repositorio (forzado por `.gitignore`).
 
 ## Antes del push real (pasos del operador)
-1. Crear el repositorio de GitHub `ellmos-ai/build-your-users-mind` como **privado**.
+1. Crear el repositorio de GitHub `open201miles/build-your-users-mind` como **privado**.
 2. Configurar el remote y hacer push.
 3. Configurar los temas: theory-of-mind, llm, user-modeling, personalization, ai-agents, prompt-analysis.
 4. Cambiar a público solo después de una deliberada liberación (el gate está en verde, el camino de Claude es suficiente en cuanto a contenido).
